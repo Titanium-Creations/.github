@@ -4,7 +4,8 @@ We make games so incredibly good
 ## Our Titles
 - Again
 - Racing
-
+- Deer Simulator 3D
+  
 ## Very Good People
 - Anjo1920
 - PhoenixPulze
@@ -12,4 +13,4 @@ We make games so incredibly good
 - Nugetinc
 
 ## Legal
-fuck you dont steal our games they are all copyrighted 
+fuck you dont steal our games they are all copyrighted somewhat
